@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	color: #0a143a;
+	font-family: 'Roboto', sans-serif;
+	font-weight: 400;
+	font-size: 14px;
+}
+a {
+	text-decoration: none;
+	color: #0a143a;
+}
+ul {
+	list-style: none;
+}
+header {
+	margin: 30px auto 24px;
+}
+.container {
+	width: 1166px;
+	display: flex;
+	margin: 0 auto;
+	padding: 0 10px;
+}
+.logo {
+	display: flex;
+	align-items: center;
+}
+.logo h2 {
+	margin-left: 6px;
+	margin-right: 20px;
+	font-size: 24px;
+	font-weight: bold;
+}
+.nav {
+	display: flex;
+	gap: 14px;
+	margin-right: 450px;
+	align-items: center;
+}
+.header_btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.post-ad-btn {
+	padding: 10px 15px;
+	background-color: #256eeb;
+	border-radius: 5px;
+	margin-left: 25px;
+}
+
+/* /////////////////////////////////////////////////// */
+
+.Search_block .container {
+	height: 50px;
+	background-color: #256eeb;
+	border-radius: 5px;
+	display: flex;
+	padding: 3px;
+}
+.search_input {
+	flex-grow: 1;
+	background: #ffffff;
+	border-radius: 5 px;
+	border: none;
+	padding: 0 22px;
+}
+
+.search_btn {
+	border: none;
+	background-color: #256eeb;
+	color: white;
+	padding: 0 17px 0 20px;
+	display: flex;
+	align-items: center;
+}
+.search_text {
+	font-size: 16px;
+	margin-left: 5px;
+}
+/*      main      */
