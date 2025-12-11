@@ -9,49 +9,209 @@
 		<script src="script.js" defer></script>
 	</head>
 	<body>
-		<header>
-			<div class="container">
-				<div class="logo">
-					<img src="img/logo.svg" alt="" />
-					<h2>Abito</h2>
-				</div>
-				<ul class="nav">
-					<li><a href="">Авто</a></li>
-					<li><a href="">Недвижимость</a></li>
-					<li><a href="">Работа</a></li>
-					<li><a href="">Услуги</a></li>
-				</ul>
-				<div class="header_btn">
-					<a href="#" class="auth-btn">Вход и регистрация</a>
-					<a href="#" class="post-ad-btn">Подать объявление</a>
+		<header class="header container">
+			<div class="navbar">
+				<a href="/index.html" class="logo">
+					<img src="img/logo.svg" alt="logo" class="logo_img" />
+				</a>
+				<nav class="navbar_menu">
+					<ul class="menu">
+						<li class="menu_item">
+							<a href="#" class="menu_link">Авто</a>
+						</li>
+						<li class="menu_item">
+							<a href="#" class="menu_link">Недвижимость</a>
+						</li>
+						<li class="menu_item">
+							<a href="#" class="menu_link">Работа</a>
+						</li>
+						<li class="menu_item">
+							<a href="#" class="menu_link">Услуги</a>
+						</li>
+					</ul>
+				</nav>
+				<div class="btn_croup">
+					<a href="#" class="btn_1">Вход и регистрация</a>
+					<a href="#" class="btn_2">Подать объявление</a>
 				</div>
 			</div>
-		</header>
-		<div class="Search_block">
-			<div class="container">
+			<div class="search-panel">
 				<input
 					type="search"
 					class="search_input"
 					placeholder="Поиск по объявлениям"
 				/>
-				<button type="submit" class="search_btn">
-					<svg
-						class="search_icon"
-						width="15"
-						height="15"
-						viewBox="0 0 15 15"
-						fill="none"
-						xmlns="http://www.w3.org/2000/svg"
-					>
-						<path
-							d="M14.6506 14.0012L10.0862 9.43675C10.9465 8.43352 11.4706 7.13293 11.4706 5.71058C11.4706 2.54822 8.89765 -0.0247192 5.7353 -0.0247192C4.20353 -0.0247192 2.76265 0.571751 1.67824 1.6544C0.595589 2.73793 -0.000881376 4.17881 9.77541e-07 5.71058C9.77541e-07 8.87293 2.57294 11.4459 5.7353 11.4459C7.15765 11.4459 8.45912 10.9218 9.46235 10.0615L14.0268 14.6259L14.6506 14.0012ZM5.7353 10.5635C3.06 10.5635 0.882354 8.38675 0.882354 5.71058C0.881472 4.41352 1.38618 3.19499 2.30294 2.2791C3.21882 1.36234 4.43824 0.857634 5.7353 0.857634C8.41059 0.857634 10.5882 3.0344 10.5882 5.71058C10.5882 8.38587 8.41059 10.5635 5.7353 10.5635Z"
-							fill="white"
-						/>
-					</svg>
-					<span class="search_text">Найти</span>
+				<button class="search_btn">
+					<img src="img/search 3.svg" class="search-icon" />
+					<span class="search_btn-text">Найти</span>
 				</button>
 			</div>
+		</header>
+		<div class="page-content container">
+			<main class="main">
+				<h2 class="page_title">Рекомендации для вас</h2>
+				<div class="cards">
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-1.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Электросамокат</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">10 980 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-2.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Пвх материал 2й сорт</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">170 ₽</strong>
+						<p class="card_text">Казань, р-н Вахитовский</p>
+						<p class="card_text">3 июля 07:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-3.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">
+									Двухсторонняя ветровка <br />для мальчика
+								</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">2 110 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-4.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Пеленальная доска на комод</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">200 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-5.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Участок 8 сот. (ИЖС)</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">101 980 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-6.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Ford Fusion, 2007</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">304 000 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-3.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">
+									Двухсторонняя ветровка <br />для мальчика
+								</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">2 110 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+					<div class="card">
+						<a href="#" class="card_link">
+							<img src="/img/card-4.jpg" alt="" class="card_img"
+						/></a>
+						<div class="card_header">
+							<a href="#" class="card_link">
+								<h3 class="card-title">Пеленальная доска на комод</h3>
+							</a>
+							<button class="like"><img src="img/like.svg" alt="" /></button>
+						</div>
+						<strong class="card_price">200 ₽</strong>
+						<p class="card_text">Казань, р-н Ново-Савиновский</p>
+						<p class="card_text">10 июля 11:39</p>
+					</div>
+				</div>
+			</main>
+			<aside class="sidebar">
+				<h4 class="sidebar_title">Сервисы и услуги</h4>
+				<div class="service">
+					<img src="img/shipping.svg" alt="" class="service_img" />
+					<h5 class="service_title">Доставка</h5>
+					<p class="service_text">
+						Проверка при получении и возможность бесплатно вернуть товар
+					</p>
+				</div>
+				<div class="service">
+					<img src="img/car.svg" alt="" class="service_img" />
+					<h5 class="service_title">Автотека</h5>
+					<p class="service_text">
+						Отчёт с историей авто: пробег, владельцы, сведения о залоге, ДТП и
+						ремонтах
+					</p>
+				</div>
+				<div class="service">
+					<img src="img/reservation.svg" alt="" class="service_img" />
+					<h5 class="service_title">Онлайн-бронирование жилья</h5>
+					<p class="service_text">
+						Посуточная аренда квартир и домов: большой выбор вариантов для
+						поездок по России
+					</p>
+				</div>
+				<hr color="#E5E5E5" />
+
+				<!-- 			footer			 -->
+
+				<footer class="footer">
+					<div class="footer_menu">
+						<p class="footer_text">© ООО «Абито», 2011–2021</p>
+						<a href="#" class="footer_text footer_href"
+							>Политика конфиденциальности</a
+						>
+						<a href="#" class="footer_text footer_href">Обработка данных</a>
+					</div>
+
+					<a href="#" class="footer_link">Реклама на сайте</a>
+					<a href="#" class="footer_link">Вакансии</a>
+					<a href="#" class="footer_link">Помощь</a>
+				</footer>
+			</aside>
 		</div>
-		<main></main>
 	</body>
 </html>

@@ -5,10 +5,10 @@
 	box-sizing: border-box;
 }
 body {
-	color: #0a143a;
 	font-family: 'Roboto', sans-serif;
-	font-weight: 400;
 	font-size: 14px;
+	color: #0a143a;
+	font-weight: 400;
 }
 a {
 	text-decoration: none;
@@ -17,70 +17,177 @@ a {
 ul {
 	list-style: none;
 }
-header {
-	margin: 30px auto 24px;
-}
+
 .container {
-	width: 1166px;
-	display: flex;
-	margin: 0 auto;
-	padding: 0 10px;
+	max-width: 1146px;
+	margin: auto;
 }
-.logo {
+/* 			header 			*/
+
+.header {
+	margin-top: 30px;
+	margin-bottom: 42px;
+}
+.navbar {
 	display: flex;
 	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 24px;
 }
-.logo h2 {
-	margin-left: 6px;
-	margin-right: 20px;
-	font-size: 24px;
-	font-weight: bold;
+.navbar_menu {
+	margin-right: auto;
 }
-.nav {
+.menu {
 	display: flex;
 	gap: 14px;
-	margin-right: 450px;
-	align-items: center;
+	margin-left: 20px;
 }
-.header_btn {
-	display: flex;
-	align-items: center;
-	justify-content: center;
+.btn_1 {
+	display: inline-block;
+	border: none;
+	background: none;
+	margin-right: 25px;
 }
-.post-ad-btn {
+.btn_2 {
+	display: inline-block;
 	padding: 10px 15px;
 	background-color: #256eeb;
 	border-radius: 5px;
-	margin-left: 25px;
+	color: white;
 }
 
-/* /////////////////////////////////////////////////// */
-
-.Search_block .container {
+/*			search			 */
+.search-panel {
 	height: 50px;
-	background-color: #256eeb;
 	border-radius: 5px;
+	background-color: #256eeb;
 	display: flex;
 	padding: 3px;
 }
 .search_input {
 	flex-grow: 1;
-	background: #ffffff;
-	border-radius: 5 px;
+	background-color: #ffffff;
+	border-radius: 5px;
 	border: none;
-	padding: 0 22px;
+	padding-left: 22px;
+	padding-right: 22px;
 }
-
 .search_btn {
-	border: none;
 	background-color: #256eeb;
+	border: none;
 	color: white;
-	padding: 0 17px 0 20px;
+	padding: 16px 20px;
 	display: flex;
 	align-items: center;
+	gap: 5px;
+	cursor: pointer;
 }
-.search_text {
+.search_btn-text {
 	font-size: 16px;
-	margin-left: 5px;
 }
-/*      main      */
+
+/* 			main			 */
+
+.page-content {
+	display: grid;
+	grid-template-columns: 9fr 3fr;
+	grid-column-gap: 30px;
+	margin-bottom: 60px;
+}
+.page_header {
+	display: flex;
+	padding-bottom: 25px;
+	align-items: center;
+}
+.page_title {
+	font-size: 24px;
+	font-weight: bold;
+	margin-bottom: 25px;
+}
+
+.card_img {
+	border-radius: 10px;
+	width: 264px;
+	height: 178px;
+	object-fit: cover;
+}
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.card-title {
+	font-size: 16px;
+	line-height: 19px;
+	color: #256eeb;
+	margin-top: 12px;
+	margin-bottom: 5px;
+}
+.card_header {
+	display: flex;
+	justify-content: space-between;
+}
+.like {
+	background-color: white;
+	border: none;
+	cursor: pointer;
+}
+.card_price {
+	font-size: 16px;
+	font-weight: bold;
+	line-height: 19px;
+	margin-bottom: 10px;
+	display: block;
+}
+.card_text {
+	line-height: 16px;
+	color: #c4c4c4;
+	margin-bottom: 4px;
+	margin-top: 0;
+}
+
+/* 			sidebar 			*/
+.sidebar_title {
+	font-size: 18px;
+	font-weight: bold;
+	margin-bottom: 23px;
+	margin-top: 9px;
+}
+.service {
+	margin-bottom: 25px;
+}
+.service_title {
+	font-weight: bold;
+	line-height: 16px;
+	margin-top: 7px;
+	margin-bottom: 5px;
+}
+.service_text {
+	line-height: 16px;
+	max-width: 217px;
+}
+
+aside hr {
+	margin-top: 37px;
+	margin-bottom: 18px;
+}
+
+/* 			footer 			*/
+.footer_menu {
+	display: flex;
+	gap: 7px;
+	flex-wrap: wrap;
+	margin-bottom: 25px;
+}
+.footer_text {
+	line-height: 16px;
+	color: #c4c4c4;
+}
+.footer_href {
+	text-decoration-line: underline;
+}
+.footer_link {
+	display: block;
+	margin-bottom: 7px;
+}
